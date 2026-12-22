@@ -1,0 +1,15 @@
+secrets.h
+.env*
+*.pem
+*.key
+*.json
+*.csv
+*.xlsx
+*.log
+*.bin
+*.elf
+*.dat
+.clasp*
+build/
+.pio/
+private/
